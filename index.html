@@ -2157,6 +2157,18 @@ const TOWNMAPS = {
     {n:"P",name:"Green Bell Park — town events green",x:46.9,y:22.1,k:"s"},
     {n:"Rt 102 ↑",name:"North road to Route 102",x:81.0,y:4.0,k:"r"},
     {n:"Rt 101 ↓",name:"South road to Route 101",x:72.0,y:95.5,k:"r"}
+  ]},
+  5040: { name:'Haywick', img:'images/loc-haywick-townmap.png', markers:[
+    {n:"1",name:"Van's Barn — Haywick Gym",x:54.9,y:75.0,k:"b"},
+    {n:"2",name:"Pokémon Center",x:56.3,y:57.9,k:"b"},
+    {n:"3",name:"PokéMart",x:56.4,y:47.2,k:"b"},
+    {n:"4",name:"Market & Shops",x:44.2,y:50.0,k:"b"},
+    {n:"5",name:"Ice Cream Shop",x:40.0,y:50.0,k:"b"},
+    {n:"6",name:"Beach Cabanas",x:76.8,y:44.4,k:"b"},
+    {n:"7",name:"Surf Shop",x:64.8,y:47.6,k:"b"},
+    {n:"L",name:"Lighthouse",x:90.6,y:90.2,k:"s"},
+    {n:"Rt 102 ↓",name:"South path to Route 102",x:39.2,y:97.6,k:"r"},
+    {n:"Rt 103 ←",name:"West road to Route 103 / Clearwater Station",x:6.5,y:13.0,k:"r"}
   ]}
 };
 function townMapHtml(tm){
@@ -2988,14 +3000,14 @@ const seededMapLocations = [
     gmnotes:'', gymType:'', gymBadge:'', gymLeader:'', gymPuzzle:'' },
   // ── HAYWICK ──
   { id:5040, order:104, type:'Gym', name:'Haywick', area:'Blossomlands', status:'Planned',
-    desc:'A coastal farm town, pretty big. Sits on a wide, slow river that catches the light beautifully in the late afternoon. Modest but full of character built over generations — sandstone buildings, wooden shutters, worn cobblestone streets near the river. A dock where flat-bottomed river boats tie up.',
-    connections:'Route 102, Doze Cove, Route 103', pokemon:'Munchlax, Snorlax',
+    desc:'A coastal farm town, pretty big. A small river runs down through it to the sea, catching the light beautifully in the late afternoon. Modest but full of character built over generations — sandstone buildings, wooden shutters, worn cobblestone streets near the water. Sandy beaches at the town\'s edge where the river meets the ocean.',
+    connections:'Route 102, Doze Cove, Route 103, Honeywater Shore', pokemon:'Munchlax, Snorlax',
     gmnotes:'',
     gymType:'Normal', gymBadge:'Plain Badge', gymLeader:'Van (Grandpa Vanilla)',
     gymPuzzle:'An older gentleman in his 60s — denim button-up, white pants, shoulder-length white hair, natural handlebar mustache. Believes Normal-type Pokémon are underrated. Endears himself to challengers.' },
   { id:5041, order:104.1, type:'Beach', name:'Doze Cove', area:'Blossomlands', status:'Planned',
     desc:'A beach connected to Haywick.',
-    connections:'Haywick', pokemon:'Slowpoke, Slowbro, Slowking',
+    connections:'Haywick, Honeywater Shore', pokemon:'Slowpoke, Slowbro, Slowking',
     gmnotes:'', gymType:'', gymBadge:'', gymLeader:'', gymPuzzle:'' },
   // ── ROUTE 103 ──
   { id:5050, order:103.5, type:'Route', name:'Route 103', area:'Blossomlands', status:'Planned',
@@ -3173,7 +3185,7 @@ const seededMapLocations = [
     gmnotes:'', gymType:'', gymBadge:'', gymLeader:'', gymPuzzle:'' },
   // ── LUCENT REGION ──
   { id:5170, order:124, type:'Wilderness', name:'Lumenrock', area:'Lumenrock', status:'Planned',
-    desc:'A northern area defined by enormous glowing crystal formations jutting from the cliffs. A major scientific hub. The crystals are geological wonders to locals — only the GM knows they are part of the dome infrastructure.',
+    desc:'A northern area defined by enormous glowing crystal formations jutting from the cliffs. A major scientific hub, the crystals treated as geological wonders by the locals who come to study them.',
     connections:'Voltara', pokemon:'',
     gmnotes:'',
     gymType:'', gymBadge:'', gymLeader:'', gymPuzzle:'' },
@@ -3388,7 +3400,7 @@ const seededMapLocations = [
     gmnotes:'', gymType:'', gymBadge:'', gymLeader:'', gymPuzzle:'' },
   { id:52302, order:103.5, type:'Beach', name:'Honeywater Shore', area:'Blossomlands', status:'Planned',
     desc:"Warm, honey-gold shallows along the Blossomlands coast where the Farwater laps at the orchards.",
-    connections:'Bellossom Hollow', pokemon:'Horsea, Seadra, Kingdra',
+    connections:'Haywick, Doze Cove', pokemon:'Horsea, Seadra, Kingdra',
     gmnotes:'', gymType:'', gymBadge:'', gymLeader:'', gymPuzzle:'' },
   { id:52303, order:111.5, type:'Beach', name:'Whisperfen Beach', area:'Mistmire', status:'Planned',
     desc:"A hushed, fog-wrapped strand on the Mistmire coast, half-swallowed by the Farwater's mist.",
